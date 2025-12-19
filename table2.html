@@ -1,0 +1,62 @@
+<!-- creating a table with the field s.n,name(firstName,secondName),Address -->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Table</title>
+</head>
+    <style>
+        table {
+            width: 70%;
+            border-collapse: collapse;
+            margin: 40px auto;
+            font-family: Arial, sans-serif;
+        }
+
+        th, td {
+            border: 1px solid black;
+            padding: 10px;
+            text-align: center;
+        }
+
+        th {
+            background-color: #f2f2f2;
+        }
+    </style>
+<body>
+    <table>
+       <tr>
+        <th rowspan="2">S.N</th>
+        <th colspan="2">Name</th>
+        <th rowspan="2">Address</th>
+    </tr>
+    <tr>
+        <th>firstName</th>
+        <th>secondName</th>
+    </tr>
+
+        <tr>
+            <td>1</td>
+            <td>pooza</td>
+            <td>Thapa</td>
+            <td>America</td>
+        </tr>
+
+        <tr>
+            <td>2</td>
+            <td>Kalapana</td>
+            <td>Thapa</td>
+            <td>Dhulikhel</td>
+        </tr>
+
+        <tr>
+            <td>3</td>
+            <td>Pujan</td>
+            <td>Thapa</td>
+            <td>kathmandu</td>
+        </tr>
+    </table>
+</body>
+</html>
